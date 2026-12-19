@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Abbasia Akhtar — Certifications</title>
+<meta name="description" content="Verified certifications, each linked to its original credential.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0b1526; --ink-2:#3d4a61; --line:#ccd4e0; --accent:#175cd3;
+  --ground:#ffffff; --wash:#eef3fc; --band:#0b1526; --band-ink:#ffffff; --band-2:#b9c6dc;
+}
+*{box-sizing:border-box}
+html{scrollbar-color:var(--line) var(--ground)}
+body{margin:0;background:var(--ground);color:var(--ink);
+  font-family:"Libre Franklin",system-ui,sans-serif;font-size:17px;line-height:1.55;
+  font-variant-numeric:tabular-nums}
+::selection{background:var(--accent);color:#fff}
+a{color:var(--accent);text-underline-offset:3px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:2px}
+.band{background:var(--band);color:var(--band-ink)}
+.band .inner{max-width:1120px;margin:0 auto;padding:84px 24px 64px}
+h1{font-size:clamp(3rem,8vw,6rem);line-height:.98;letter-spacing:-.035em;font-weight:900;margin:0;text-wrap:balance}
+.purpose{color:var(--band-2);max-width:52ch;margin:24px 0 0;font-size:1.15rem}
+.purpose strong{color:var(--band-ink)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px 96px}
+.tools{display:flex;flex-wrap:wrap;gap:20px 28px;align-items:flex-end;
+  padding:36px 0 28px;border-bottom:2.5px solid var(--ink)}
+.field{display:flex;flex-direction:column;gap:8px}
+.field.grow{flex:1 1 280px}
+.field label{font-weight:700;font-size:.95rem}
+.field input,.field select{font:inherit;padding:12px 14px;border:1.5px solid var(--ink);
+  border-radius:4px;background:var(--ground);color:var(--ink);min-height:50px}
+.field input::placeholder{color:var(--ink-2)}
+.count{color:var(--ink-2);margin:0;padding-bottom:14px}
+.register{list-style:none;margin:0;padding:0}
+.entry{display:grid;grid-template-columns:150px 1fr auto;gap:8px 36px;
+  padding:40px 12px 44px;border-bottom:1px solid var(--line)}
+.entry:hover{background:var(--wash)}
+.when{color:var(--ink-2);font-weight:500;padding-top:12px}
+.when strong{display:block;color:var(--ink);font-size:2rem;line-height:1.1;font-weight:900;letter-spacing:-.02em}
+h2{font-size:clamp(1.9rem,4vw,3rem);line-height:1.08;letter-spacing:-.028em;font-weight:900;margin:0;text-wrap:balance}
+.issuer{color:var(--ink-2);margin:10px 0 0;font-size:1.08rem}
+.skills{margin:18px 0 0;color:var(--ink-2);max-width:68ch}
+.skills b{color:var(--ink)}
+.actions{display:flex;flex-direction:column;gap:10px;align-items:stretch;padding-top:8px}
+.verify{white-space:nowrap;text-align:center;font-weight:700;text-decoration:none;color:#fff;
+  background:var(--accent);border:1.5px solid var(--accent);border-radius:999px;padding:12px 22px}
+.verify:hover{background:var(--ink);border-color:var(--ink)}
+.copy{font:inherit;font-weight:700;cursor:pointer;background:transparent;color:var(--accent);
+  border:1.5px solid var(--accent);border-radius:999px;padding:11px 22px;min-height:48px}
+.copy:hover{background:var(--wash)}
+details{grid-column:2;margin-top:8px}
+summary{cursor:pointer;font-weight:700;color:var(--accent);padding:8px 0;min-height:44px}
+details ol{margin:8px 0 4px;padding-left:1.4em;color:var(--ink-2);
+  columns:2;column-gap:48px;max-width:820px}
+details li{margin:6px 0;break-inside:avoid}
+.cred{grid-column:2;color:var(--ink-2);font-size:.95rem;margin:12px 0 0}
+.empty{display:none;padding:56px 12px;color:var(--ink-2);border-bottom:1px solid var(--line);font-size:1.1rem}
+footer{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;padding-top:36px;color:var(--ink-2);font-size:.95rem}
+.print{font:inherit;font-weight:700;cursor:pointer;background:transparent;color:var(--ink);
+  border:1.5px solid var(--ink);border-radius:999px;padding:11px 22px;min-height:48px}
+.print:hover{background:var(--ink);color:#fff}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (max-width:760px){
+  .band .inner{padding:56px 24px 44px}
+  .entry{grid-template-columns:1fr;padding:32px 4px 36px}
+  .when{padding-top:0}.when strong{display:inline;font-size:1.1rem;margin-right:10px}
+  details,.cred{grid-column:1}
+  details ol{columns:1}
+  .actions{flex-direction:row;flex-wrap:wrap}
+}
+@media (prefers-reduced-motion:no-preference){
+  .entry,.verify,.copy,.print{transition:background .18s ease-out,color .18s ease-out,border-color .18s ease-out}
+}
+@media print{
+  .tools,.actions,.print{display:none}
+  .band{background:#fff;color:#000}.purpose{color:#333}.purpose strong{color:#000}
+  .band .inner{padding:24px}.wrap{padding-bottom:24px}
+  details{display:block}details ol{display:block}
+  .entry{break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<header class="band"><div class="inner">
+  <h1>Abbasia Akhtar</h1>
+  <p class="purpose">A register of certifications. Every entry names its issuer and date and links to the <strong>original credential</strong>, so anyone can verify it at the source in one click.</p>
+</div></header>
+
+<div class="wrap">
+<div class="tools" role="search">
+  <div class="field grow">
+    <label for="q">Search by title, issuer or skill</label>
+    <input id="q" type="search" placeholder="Try “Agile” or “Google”  ( / )" autocomplete="off">
+  </div>
+  <div class="field">
+    <label for="issuer">Issuer</label>
+    <select id="issuer"><option value="">All issuers</option></select>
+  </div>
+  <div class="field">
+    <label for="sort">Order</label>
+    <select id="sort">
+      <option value="new">Newest first</option>
+      <option value="old">Oldest first</option>
+    </select>
+  </div>
+  <p class="count" id="count" aria-live="polite"></p>
+</div>
+
+<main>
+<ul class="register" id="register" aria-label="Certifications"></ul>
+<p class="empty" id="empty">No certification matches. Clear the search or choose “All issuers” to see the full register.</p>
+</main>
+
+<footer>
+  <span>Dates and credential IDs are shown exactly as issued.</span>
+  <button class="print" type="button" onclick="window.print()">Print / save as PDF</button>
+</footer>
+</div>
+
+<script>
+const CERTIFICATIONS = [
+  {
+    title: "Google Project Management",
+    kind: "Professional Certificate",
+    issuer: "Google Career Certificates",
+    platform: "Coursera",
+    date: "2026-04-03",
+    credential: "6W5HS6QYQ35N",
+    verify: "https://coursera.org/verify/professional-cert/6W5HS6QYQ35N",
+    skills: ["Project planning","Agile project management","Stakeholder communications",
+             "Team leadership","Quality assurance","Project closure"],
+    courses: ["Foundations of Project Management",
+              "Project Initiation: Starting a Successful Project",
+              "Project Planning: Putting It All Together",
+              "Project Execution: Running the Project",
+              "Agile Project Management",
+              "Capstone: Applying Project Management in the Real World",
+              "Accelerate Your Job Search with AI"]
+  }
+];
+
+const register = document.getElementById("register");
+const count = document.getElementById("count");
+const empty = document.getElementById("empty");
+const q = document.getElementById("q");
+const issuerSel = document.getElementById("issuer");
+const sortSel = document.getElementById("sort");
+const fmt = new Intl.DateTimeFormat("en-GB",{day:"numeric",month:"long",year:"numeric"});
+
+[...new Set(CERTIFICATIONS.map(c => c.issuer))].sort().forEach(name => {
+  const o = document.createElement("option"); o.value = name; o.textContent = name;
+  issuerSel.appendChild(o);
+});
+
+function render(){
+  const needle = q.value.trim().toLowerCase();
+  const list = CERTIFICATIONS
+    .filter(c => !issuerSel.value || c.issuer === issuerSel.value)
+    .filter(c => [c.title,c.kind,c.issuer,c.platform,c.credential,...c.skills]
+      .join(" ").toLowerCase().includes(needle))
+    .sort((a,b) => sortSel.value === "new"
+      ? b.date.localeCompare(a.date) : a.date.localeCompare(b.date));
+
+  register.innerHTML = list.map(c => {
+    const d = new Date(c.date + "T00:00:00");
+    return `<li class="entry">
+      <div class="when"><strong>${d.getFullYear()}</strong>${fmt.format(d)}</div>
+      <div>
+        <h2>${c.title}</h2>
+        <p class="issuer">${c.kind} · ${c.issuer}, via ${c.platform}</p>
+        <p class="skills"><b>Skills:</b> ${c.skills.join(", ")}.</p>
+      </div>
+      <div class="actions">
+        <a class="verify" href="${c.verify}" target="_blank" rel="noopener">Verify credential</a>
+        <button class="copy" type="button" data-copy="${c.credential}">Copy credential ID</button>
+      </div>
+      ${c.courses ? `<details><summary>${c.courses.length} courses in this certificate</summary>
+        <ol>${c.courses.map(x=>`<li>${x}</li>`).join("")}</ol></details>` : ""}
+      <p class="cred">Credential ID ${c.credential}</p>
+    </li>`;
+  }).join("");
+  count.textContent = list.length === 1 ? "1 certification" : `${list.length} certifications`;
+  empty.style.display = list.length ? "none" : "block";
+}
+render();
+[q, issuerSel, sortSel].forEach(el => el.addEventListener("input", render));
+
+register.addEventListener("click", async e => {
+  const btn = e.target.closest("[data-copy]");
+  if (!btn) return;
+  try {
+    await navigator.clipboard.writeText(btn.dataset.copy);
+    btn.textContent = "Copied";
+  } catch { btn.textContent = btn.dataset.copy; }
+  setTimeout(() => btn.textContent = "Copy credential ID", 2000);
+});
+
+document.addEventListener("keydown", e => {
+  if (e.key === "/" && !/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)) {
+    e.preventDefault(); q.focus();
+  }
+});
+</script>
+</body>
+</html>
